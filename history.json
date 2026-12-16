@@ -1,30 +1,30 @@
 {
   "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=vk.com&type=tcp&upmbps=10&downmbps=50": {
-    "success_count": 372,
+    "success_count": 373,
     "fail_count": 0,
     "first_seen": 1786213933,
     "name": "0628 | \ud83c\udde8\ud83c\uddf3 HongKong | \ud83c\udff3\ufe0f SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu",
     "last_speed": 1.0,
-    "last_lat": 99,
-    "last_test": 1797429390
+    "last_lat": 100,
+    "last_test": 1797460147
   },
   "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=vk.com": {
-    "success_count": 267,
+    "success_count": 268,
     "fail_count": 0,
     "first_seen": 1787773407,
     "name": "7567 | \ud83c\udde8\ud83c\uddf3 HongKong | \ud83c\udff3\ufe0f SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vk.com": {
     "success_count": 265,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1787773407,
     "name": "5087 | \ud83c\udf10 Unknown | \ud83c\udff3\ufe0f SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp&fp=safari": {
     "success_count": 6,
@@ -98,15 +98,6 @@
     "last_lat": 100,
     "last_test": 1796979053
   },
-  "hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@201.24.51.186:443/?sni=ru12.abyssguard.online": {
-    "success_count": 1,
-    "fail_count": 2,
-    "first_seen": 1796702293,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104,
-    "last_speed": 1.0,
-    "last_lat": 99
-  },
   "vless://7ac9ebfc-2c32-4087-ab11-8728d2b004f9@109.248.59.57:9444?security=reality&flow=xtls-rprx-vision&pbk=htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY&sid=4d5a8177213c0979&sni=www.samsung.com&fp=chrome": {
     "success_count": 7,
     "fail_count": 2,
@@ -115,42 +106,6 @@
     "last_speed": 1.0,
     "last_lat": 99,
     "last_test": 1797208137
-  },
-  "hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@201.34.134.10:443?sni=ru12.abyssguard.online&fp=firefox&alpn=h3": {
-    "success_count": 1,
-    "fail_count": 2,
-    "first_seen": 1796702293,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104,
-    "last_speed": 1.0,
-    "last_lat": 99
-  },
-  "hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@217.199.254.76:443/?sni=ru12.abyssguard.online": {
-    "success_count": 1,
-    "fail_count": 2,
-    "first_seen": 1796702293,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104,
-    "last_speed": 1.0,
-    "last_lat": 100
-  },
-  "hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@201.34.134.10:443/?sni=ru12.abyssguard.online": {
-    "success_count": 1,
-    "fail_count": 2,
-    "first_seen": 1796702293,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104,
-    "last_speed": 1.0,
-    "last_lat": 99
-  },
-  "hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@217.199.254.76:443?sni=ru12.abyssguard.online&fp=firefox&alpn=h3": {
-    "success_count": 1,
-    "fail_count": 2,
-    "first_seen": 1796702293,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104,
-    "last_speed": 1.0,
-    "last_lat": 99
   },
   "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw&fp=safari": {
     "success_count": 4,
@@ -178,97 +133,6 @@
     "last_speed": 1.0,
     "last_lat": 100,
     "last_test": 1796924438
-  },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&type=xhttp&path=%2F&host=mama544.baklajann.ru&mode=auto&fp=edge": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddeb\ud83c\uddf7 France | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&type=xhttp&path=%2F&host=mama544.baklajann.ru&mode=auto&fp=firefox": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddeb\ud83c\uddf7 France | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://a5893c8b-28a2-4947-9a1c-708db25506c3@185.229.9.240:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1uox9vg8wi_akm_7I_v8xM0MF32jTtqkxlvnqC9Yux8&security=reality&sid=27e53bbcab7593d7&sni=yandex.ru&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0096|",
-    "last_test": 1796846104
-  },
-  "vless://868dfa99-bfc3-4fb4-b8e6-dfd5a427192c@146.158.71.111:443?flow=xtls-rprx-vision&security=reality&sni=river-3-369.rtbcdn.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=b17ef6d19c7a&fp=ios": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddf3\ud83c\uddf1 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://868dfa99-bfc3-4fb4-b8e6-dfd5a427192c@146.158.71.111:443?flow=xtls-rprx-vision&security=reality&sni=river-3-369.rtbcdn.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=b17ef6d19c7a&fp=edge": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddf3\ud83c\uddf1 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://868dfa99-bfc3-4fb4-b8e6-dfd5a427192c@146.158.71.111:443?flow=xtls-rprx-vision&security=reality&sni=river-3-369.rtbcdn.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=b17ef6d19c7a&fp=firefox": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddf3\ud83c\uddf1 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?sni=atelier.asoft.help&alpn=h3": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddec\ud83c\udde7 United Kingdom [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@136.234.20.133:443?security=reality&sni=18571ex.us14.hopnode.icu&pbk=MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0&sid=cf7f0ad2e222f3f7&type=xhttp&path=%2F013f4e42e8a3&mode=auto&fp=safari": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://2c2a358c-30c8-005e-8caf-7c6a1ebe4b81@176.108.250.177:443?flow=xtls-rprx-vision&security=reality&sni=cl1.ghostik.sbs&pbk=vB0lvDXVPPuWgYXoarYpLHm39E0y82sWPiThM0oMOxc&fp=android": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde8\ud83c\udde6 Canada | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "hysteria2://us%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1796846104
-  },
-  "hysteria2://us%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?sni=atelier.asoft.help&alpn=h3": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.17.139:9448?security=reality&sni=c.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=android": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde8\ud83c\udded Switzerland | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@136.234.20.133:443?security=reality&sni=18571ex.us14.hopnode.icu&pbk=MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0&sid=cf7f0ad2e222f3f7&type=xhttp&path=%2F013f4e42e8a3&mode=auto&fp=firefox": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States | [*CIDR]",
-    "last_test": 1796846104
   },
   "vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.17.139:9448?security=reality&sni=c.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=ios": {
     "success_count": 1,
@@ -305,69 +169,6 @@
     "last_speed": 1.0,
     "last_lat": 100,
     "last_test": 1796924438
-  },
-  "vless://c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8@93.188.184.150:443?encryption=none&fp=ios&mode=gun&pbk=aYz4_13W8gtAXGBrWeqJXtExahAJ9kUPDapqeyAlYCk&security=reality&serviceName=ru-api&sni=ru-1-2.unturned-rust-dead.lol&type=grpc": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0030|",
-    "last_test": 1796846104
-  },
-  "vless://6a2aff19-ff1f-4a13-96c8-a4d8986a9699@78.159.246.179:2053?alpn=http%2F1.1%2Ch2&encryption=none&extra=null&fp=firefox&host=randomquaint.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=randomquaint.net&type=xhttp": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0023|",
-    "last_test": 1796846104
-  },
-  "vless://b69cf773-da16-486e-afce-a45b94f998b3@45.139.184.183:8443?encryption=none&host=senflarelink-node-2ott2x.pages.dev&path=%2Fflow%3D&security=tls&sni=senflarelink-node-2ott2x.pages.dev&type=ws&fp=ios": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde8\ud83c\udde6 \ud83c\udde9\ud83c\uddea \ud83c\uddf0\ud83c\uddf7 \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://ab88b2e0-3cfa-4625-8aa2-52b1a973d089@141.133.181.137:2096?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&fp=qq": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddeb\ud83c\uddee Finland | \ud83c\udf10 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@136.234.20.133:443?security=reality&sni=18571ex.us14.hopnode.icu&pbk=MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0&sid=cf7f0ad2e222f3f7&type=xhttp&path=%2F013f4e42e8a3&mode=auto&fp=chrome": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=firefox": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104
-  },
-  "hysteria2://de%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://c3db7657-88ce-42a6-b998-1e0364b277ac@78.159.250.34:4510?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=hkvjyE8WMKHvdGfMta7PAIGz6HAv2WiXvWvAQmsE_DM&security=reality&sid=2d0c188798bae174&sni=9c99da.usecache.net&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0090|",
-    "last_test": 1796846104
-  },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&type=xhttp&path=%2F&host=mama544.baklajann.ru&mode=auto&fp=safari": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddeb\ud83c\uddf7 France | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104
   },
   "vless://2c2a358c-30c8-005e-8caf-7c6a1ebe4b81@176.108.250.177:443?flow=xtls-rprx-vision&security=reality&sni=cl1.ghostik.sbs&pbk=vB0lvDXVPPuWgYXoarYpLHm39E0y82sWPiThM0oMOxc&fp=ios": {
     "success_count": 1,
@@ -423,27 +224,6 @@
     "last_lat": 99,
     "last_test": 1796924438
   },
-  "vless://4c346148-ece9-487a-bffb-ba5a399b2d71@188.225.83.133:443?encryption=none&mode=gun&pbk=JqmkP6Fys7jN2Fu1iDJuWKVNPhlgHfy_pj1DHFVKVhw&security=reality&sid=a1b2c3d4e5f6a7b8&type=grpc": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddea\ud83c\uddea\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0072|",
-    "last_test": 1796846104
-  },
-  "vless://633f424e-2b11-48da-a6b3-a849dd71456f@45.12.75.242:26424?encryption=none&fp=qq&pbk=l8AubqcxQO-HRFJy4pZL1vbLOo-eXit69s-XulSELE0&security=reality&sid=23103e1e&sni=ya.ru&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0027|",
-    "last_test": 1796846104
-  },
-  "vless://6ca71e19-4c16-4f60-90f9-910a77dc3520@109.71.247.77:443?security=tls&sni=bridge-nl.slatebridgesystems.blog&alpn=http%2F1.1&type=ws&host=bridge-nl.slatebridgesystems.blog&path=%2Fd261631c8197bedd4474be8767397909f36860c9&fp=chrome": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde8\ud83c\udded Switzerland | [*CIDR]",
-    "last_test": 1796846104
-  },
   "vless://2c2a358c-30c8-005e-8caf-7c6a1ebe4b81@176.108.250.177:443?flow=xtls-rprx-vision&security=reality&sni=cl1.ghostik.sbs&pbk=vB0lvDXVPPuWgYXoarYpLHm39E0y82sWPiThM0oMOxc&fp=firefox": {
     "success_count": 1,
     "fail_count": 2,
@@ -471,20 +251,6 @@
     "last_lat": 100,
     "last_test": 1796979053
   },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=qq": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@136.234.20.133:443?security=reality&sni=18571ex.us14.hopnode.icu&pbk=MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0&sid=cf7f0ad2e222f3f7&type=xhttp&path=%2F013f4e42e8a3&mode=auto&fp=edge": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8 United States | [*CIDR]",
-    "last_test": 1796846104
-  },
   "vless://cd404b9a-a91b-4037-bd12-9f2a4467fa23@168.113.128.68:20103?flow=xtls-rprx-vision&security=tls&sni=flatknot.net&alpn=h2%2Chttp%2F1.1&fp=android": {
     "success_count": 1,
     "fail_count": 2,
@@ -503,27 +269,6 @@
     "last_lat": 100,
     "last_test": 1796924438
   },
-  "vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@193.233.113.47:13443?security=reality&sni=editorial.quietharbor-press.uk&pbk=JiLstru4AUUlD97_u-2RYI4cq7DCuOMbPbNUwJIKnxA&sid=5d6956fa&type=grpc&serviceName=cas-za&mode=multi&fp=qq": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddff\ud83c\udde6 South Africa | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://a5893c8b-28a2-4947-9a1c-708db25506c3@95.129.236.54:443?encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2F7b101e2ddcdc731ab25531e04f964444&security=tls&sni=client.lk.nehtar.online&type=ws": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0087|",
-    "last_test": 1796846104
-  },
-  "vless://633f424e-2b11-48da-a6b3-a849dd71456f@45.12.75.242:26424?encryption=none&pbk=l8AubqcxQO-HRFJy4pZL1vbLOo-eXit69s-XulSELE0&security=reality&sid=23103e1e&sni=ya.ru&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0028|",
-    "last_test": 1796846104
-  },
   "vless://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@130.49.150.138:42414?security=reality&sni=www.cloudflare.com&pbk=SqBKgczOVdJa9AKVJu_0uMSogfqvBfn9svHddFrflUk&sid=812e57d7ba8bd8c8&type=grpc&serviceName=grpc&mode=gun&fp=qq": {
     "success_count": 1,
     "fail_count": 2,
@@ -532,20 +277,6 @@
     "last_speed": 1.0,
     "last_lat": 100,
     "last_test": 1796924438
-  },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&type=xhttp&path=%2F&host=mama544.baklajann.ru&mode=auto&fp=chrome": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddeb\ud83c\uddf7 France | \ud83c\udf10 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://868dfa99-bfc3-4fb4-b8e6-dfd5a427192c@146.158.71.111:443?flow=xtls-rprx-vision&security=reality&sni=river-3-369.rtbcdn.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=b17ef6d19c7a&fp=qq": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddf3\ud83c\uddf1 | [*CIDR]",
-    "last_test": 1796846104
   },
   "vless://0605fed5-ce33-0067-9a93-2c72347cb649@135.106.168.125:443?security=tls&sni=edge07.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=ios": {
     "success_count": 1,
@@ -556,20 +287,6 @@
     "last_lat": 100,
     "last_test": 1796924438
   },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=safari": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://6ca71e19-4c16-4f60-90f9-910a77dc3520@109.71.247.77:443?security=tls&sni=bridge-nl.slatebridgesystems.blog&alpn=http%2F1.1&type=ws&host=bridge-nl.slatebridgesystems.blog&path=%2Fd261631c8197bedd4474be8767397909f36860c9&fp=ios": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde8\ud83c\udded Switzerland | [*CIDR]",
-    "last_test": 1796846104
-  },
   "vless://0605fed5-ce33-0067-9a93-2c72347cb649@135.106.168.125:443?security=tls&sni=edge07.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=firefox": {
     "success_count": 1,
     "fail_count": 2,
@@ -579,20 +296,6 @@
     "last_lat": 100,
     "last_test": 1796924438
   },
-  "vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=chrome": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://c3db7657-88ce-42a6-b998-1e0364b277ac@78.159.250.34:4510?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=hkvjyE8WMKHvdGfMta7PAIGz6HAv2WiXvWvAQmsE_DM&security=reality&sid=2d0c188798bae174&sni=9c99da.usecache.net&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0097|",
-    "last_test": 1796846104
-  },
   "vless://0605fed5-ce33-0067-9a93-2c72347cb649@135.106.168.125:443?security=tls&sni=edge07.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=android": {
     "success_count": 1,
     "fail_count": 2,
@@ -601,27 +304,6 @@
     "last_speed": 1.0,
     "last_lat": 100,
     "last_test": 1796924438
-  },
-  "vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@193.233.113.47:13443?security=reality&sni=editorial.quietharbor-press.uk&pbk=JiLstru4AUUlD97_u-2RYI4cq7DCuOMbPbNUwJIKnxA&sid=5d6956fa&type=grpc&serviceName=cas-za&mode=multi&fp=edge": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddff\ud83c\udde6 South Africa | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://c3db7657-88ce-42a6-b998-1e0364b277ac@78.159.250.34:4510?encryption=none&flow=xtls-rprx-vision&pbk=hkvjyE8WMKHvdGfMta7PAIGz6HAv2WiXvWvAQmsE_DM&security=reality&sid=2d0c188798bae174&sni=9c99da.usecache.net&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0098|",
-    "last_test": 1796846104
-  },
-  "vless://a5893c8b-28a2-4947-9a1c-708db25506c3@185.229.9.240:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=YBIVqJtsRjtlEYmEyfRRL_rh5k49rY20jMVGbaQlySI&security=reality&sid=27e53bbcab7593d7&sni=max.ru&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0094|",
-    "last_test": 1796846104
   },
   "vless://cd404b9a-a91b-4037-bd12-9f2a4467fa23@168.113.128.68:20103?flow=xtls-rprx-vision&security=tls&sni=flatknot.net&alpn=h2%2Chttp%2F1.1&fp=chrome": {
     "success_count": 1,
@@ -668,41 +350,6 @@
     "last_lat": 100,
     "last_test": 1796924438
   },
-  "vless://6ca71e19-4c16-4f60-90f9-910a77dc3520@109.71.247.77:443?security=tls&sni=bridge-nl.slatebridgesystems.blog&alpn=http%2F1.1&type=ws&host=bridge-nl.slatebridgesystems.blog&path=%2Fd261631c8197bedd4474be8767397909f36860c9&fp=edge": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde8\ud83c\udded Switzerland | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@193.233.113.47:13443?security=reality&sni=editorial.quietharbor-press.uk&pbk=JiLstru4AUUlD97_u-2RYI4cq7DCuOMbPbNUwJIKnxA&sid=5d6956fa&type=grpc&serviceName=cas-za&mode=multi&fp=safari": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddff\ud83c\udde6 South Africa | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddec\ud83c\udde7 United Kingdom [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://4c346148-ece9-487a-bffb-ba5a399b2d71@188.225.83.133:443?encryption=none&fp=chrome&mode=gun&pbk=JqmkP6Fys7jN2Fu1iDJuWKVNPhlgHfy_pj1DHFVKVhw&security=reality&sid=a1b2c3d4e5f6a7b8&type=grpc": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddea\ud83c\uddea\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0073|",
-    "last_test": 1796846104
-  },
-  "vless://6ca71e19-4c16-4f60-90f9-910a77dc3520@109.71.247.77:443?security=tls&sni=bridge-nl.slatebridgesystems.blog&alpn=http%2F1.1&type=ws&host=bridge-nl.slatebridgesystems.blog&path=%2Fd261631c8197bedd4474be8767397909f36860c9&fp=firefox": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\udde8\ud83c\udded Switzerland | [*CIDR]",
-    "last_test": 1796846104
-  },
   "vless://ab88b2e0-3cfa-4625-8aa2-52b1a973d089@141.133.181.137:2096?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&fp=safari": {
     "success_count": 1,
     "fail_count": 2,
@@ -711,20 +358,6 @@
     "last_speed": 1.0,
     "last_lat": 100,
     "last_test": 1796924438
-  },
-  "vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@193.233.113.47:13443?security=reality&sni=editorial.quietharbor-press.uk&pbk=JiLstru4AUUlD97_u-2RYI4cq7DCuOMbPbNUwJIKnxA&sid=5d6956fa&type=grpc&serviceName=cas-za&mode=multi&fp=firefox": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddff\ud83c\udde6 South Africa | [*CIDR]",
-    "last_test": 1796846104
-  },
-  "vless://66217279-de40-4b62-b2bb-9c33b8fb7a01@37.18.14.145:7445?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=S_s3FVodJIep88KnIgT0cZLUMB2tAJHTJEn0o-J03G8&security=reality&sid=283f4b51fbe39ad9&sni=passport.yandex.ru&type=raw": {
-    "success_count": 0,
-    "fail_count": 2,
-    "first_seen": 1796785847,
-    "name": "\ud83c\uddfa\ud83c\uddf8\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0102|",
-    "last_test": 1796846104
   },
   "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@136.234.20.133:443?security=reality&sni=8746e2g.us14.hopnode.icu&pbk=-mhMi9KZasWjBJ5e8QOckaF7lfLC5F6LR0OVddCvDg4&sid=6a77083161571ff5&type=grpc&serviceName=05d3b008236c&mode=gun&fp=firefox": {
     "success_count": 1,
@@ -3174,22 +2807,22 @@
     "last_test": 1797208137
   },
   "vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?security=reality&flow=xtls-rprx-vision&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp&headerType=none&host=9a7c6ct.msk5.hopnode.icu&path=%2F&fp=edge": {
-    "success_count": 4,
+    "success_count": 5,
     "fail_count": 0,
     "first_seen": 1797146257,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
     "last_speed": 1.0,
-    "last_lat": 100,
-    "last_test": 1797429390
+    "last_lat": 99,
+    "last_test": 1797460147
   },
   "vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?security=reality&flow=xtls-rprx-vision&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp&headerType=none&host=9a7c6ct.msk5.hopnode.icu&path=%2F&fp=firefox": {
-    "success_count": 4,
+    "success_count": 5,
     "fail_count": 0,
     "first_seen": 1797146257,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
     "last_speed": 1.0,
-    "last_lat": 100,
-    "last_test": 1797429390
+    "last_lat": 99,
+    "last_test": 1797460147
   },
   "vless://ed2fd84c-2f90-4375-96ef-90b2d07e80ae@189.74.106.144:443?flow=xtls-rprx-vision&security=reality&sni=api.lindenfluss.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq": {
     "success_count": 1,
@@ -3462,13 +3095,13 @@
     "last_test": 1797272882
   },
   "vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?security=reality&flow=xtls-rprx-vision&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp&headerType=none&host=9a7c6ct.msk5.hopnode.icu&path=%2F&fp=ios": {
-    "success_count": 4,
+    "success_count": 5,
     "fail_count": 0,
     "first_seen": 1797146257,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
     "last_speed": 1.0,
-    "last_lat": 100,
-    "last_test": 1797429390
+    "last_lat": 99,
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&fp=safari": {
     "success_count": 0,
@@ -3814,13 +3447,13 @@
     "last_test": 1797374155
   },
   "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=firefox": {
-    "success_count": 3,
+    "success_count": 4,
     "fail_count": 0,
     "first_seen": 1797208137,
-    "name": "\ud83c\udde9\ud83c\uddea Germany [*CIDR] VK",
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?encryption=none&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&authority=&serviceName=grpc-tunnel&mode=gun&fp=chrome": {
     "success_count": 0,
@@ -3831,12 +3464,12 @@
   },
   "vless://7d7ddbc1-c455-4f01-b858-46b37e8e5a8d@gw4.securecdn-app.xyz:23457?flow=xtls-rprx-vision&type=raw&security=reality&sni=n15.securecdn-app.xyz&pbk=BrpbXfB9LOjhxGAp4vSR_vUn_p2EvLKSJvDOPXxI-hg&sid=b7f40172d30c6412&fp=firefox": {
     "success_count": 2,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797208137,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@168.113.137.79:443?alpn=http%2F1.1&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&security=tls&sni=ridge79.nookandladle.xyz&type=ws&fp=chrome": {
     "success_count": 2,
@@ -3948,12 +3581,12 @@
   },
   "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=firefox": {
     "success_count": 3,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797208137,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&fp=qq": {
     "success_count": 2,
@@ -3973,12 +3606,12 @@
   },
   "vless://7d7ddbc1-c455-4f01-b858-46b37e8e5a8d@gw4.securecdn-app.xyz:23457?flow=xtls-rprx-vision&type=raw&security=reality&sni=n15.securecdn-app.xyz&pbk=BrpbXfB9LOjhxGAp4vSR_vUn_p2EvLKSJvDOPXxI-hg&sid=b7f40172d30c6412&fp=chrome": {
     "success_count": 2,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797208137,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://bfe9575f-c70f-41d4-83d1-941712b1e802@83.222.27.109:443?security=tls&sni=turkey.hisan.space&alpn=h2&type=xhttp&host=turkey.hisan.space&path=%2Fupload%2Fpart%2F&mode=auto&fp=edge": {
     "success_count": 0,
@@ -4243,13 +3876,13 @@
     "last_test": 1797272882
   },
   "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&fp=firefox": {
-    "success_count": 3,
+    "success_count": 4,
     "fail_count": 0,
     "first_seen": 1797208137,
-    "name": "\ud83c\uddeb\ud83c\uddee Finland | \ud83c\udf10 [*CIDR] VK",
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
     "last_speed": 1.0,
-    "last_lat": 100,
-    "last_test": 1797429390
+    "last_lat": 99,
+    "last_test": 1797460147
   },
   "vless://20be5387-ac14-45ea-a9d5-9ceb89eb64da@66.90.93.77:443?security=tls&sni=20be5387.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=android": {
     "success_count": 0,
@@ -4304,10 +3937,10 @@
   },
   "vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&insecure=1&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=edge": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797272882,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 100
   },
@@ -4685,10 +4318,10 @@
   },
   "vless://55bd4521-3f45-4749-9855-6f37d0140984@83.171.241.164:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797272882,
     "name": "\ud83c\uddf1\ud83c\uddfe Libya [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
@@ -4777,13 +4410,13 @@
     "last_test": 1797374155
   },
   "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&fp=edge&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws": {
-    "success_count": 2,
+    "success_count": 3,
     "fail_count": 0,
     "first_seen": 1797272882,
-    "name": "\ud83c\uddeb\ud83c\uddee Finland | \ud83c\udf10 [*CIDR] VK",
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
     "last_speed": 1.0,
-    "last_lat": 99,
-    "last_test": 1797429390
+    "last_lat": 100,
+    "last_test": 1797460147
   },
   "vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=tuzema.karzino-connected.com&type=tcp&headerType=none&path=%2F": {
     "success_count": 0,
@@ -4837,13 +4470,13 @@
     "last_test": 1797374155
   },
   "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome": {
-    "success_count": 2,
+    "success_count": 3,
     "fail_count": 0,
     "first_seen": 1797272882,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
     "last_speed": 1.0,
-    "last_lat": 99,
-    "last_test": 1797429390
+    "last_lat": 100,
+    "last_test": 1797460147
   },
   "vless://633f424e-2b11-48da-a6b3-a849dd71456f@45.12.75.242:26424?encryption=none&fp=chrome&pbk=l8AubqcxQO-HRFJy4pZL1vbLOo-eXit69s-XulSELE0&security=reality&sid=23103e1e&sni=ya.ru&type=raw": {
     "success_count": 0,
@@ -4884,10 +4517,10 @@
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&security=reality&sid=468c24cd9125cb78&sni=park-notes.online&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797272882,
     "name": "\ud83c\uddf8\ud83c\uddea Sweden [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 100
   },
@@ -4928,10 +4561,10 @@
   },
   "vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&insecure=1&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sid=&sni=absolute-disaster.org&type=tcp&fp=random": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797272882,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 100
   },
@@ -5000,19 +4633,19 @@
   },
   "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?alpn=http%2F1.1&fp=safari&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797272882,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://Fluffy_VPN-Oth8rOq3@104.171.135.229:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=absolute-disaster.org&fp=firefox&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&type=tcp&headerType=none&host=absolute-disaster.org": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797272882,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 100
   },
@@ -5050,10 +4683,10 @@
   },
   "vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&insecure=1&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=safari": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797272882,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
@@ -5288,13 +4921,13 @@
     "last_test": 1797429390
   },
   "vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&fp=firefox&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de": {
-    "success_count": 2,
+    "success_count": 3,
     "fail_count": 0,
     "first_seen": 1797272882,
-    "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR] VK",
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp&fp=qq": {
     "success_count": 0,
@@ -5305,55 +4938,55 @@
   },
   "vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@196.240.125.197:8443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-v2.adhara.gripe&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@vellum.filnex.baby:443?encryption=none&type=grpc&security=tls&sni=rookery.moltex.click&fp=firefox&alpn=h2&serviceName=glush.de3.v1": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://e6618e74-ac18-4ac6-b70b-d2c357a8be86@87.228.80.176:80?type=grpc&security=tls&fp=firefox&sni=cdn.juk.su&serviceName=grpc": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf8\ud83c\uddea Sweden [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@sundial.filnex.baby:443?encryption=none&type=ws&security=tls&sni=silverfen.elvano.website&fp=firefox&alpn=http/1.1&path=/api/de4/stream": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://e777327e-b885-4aba-9a4f-e0d0fc0986fb@153.80.254.12:443?security=reality&sni=f776ae32.al4.hopnode.icu&fp=firefox&pbk=Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik&sid=dc05dd1014774457": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde6\ud83c\uddf1 Albania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
@@ -5365,31 +4998,31 @@
     "last_test": 1797429390
   },
   "vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?type=tcp&security=reality&path=/&sni=www.wildberries.ru&fp=chrome&flow=xtls-rprx-vision&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
   "vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ec51edt.de12.velloran.shop&fp=firefox&pbk=_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM&sid=ffc29a8801083c28": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 100
   },
   "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@95.129.236.54:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=lk.nehtar.online&path=%2Fgateway%2Fv1%2Fws%2F664a6330e44c11cef47aba817f840caa&security=tls&sni=lk.nehtar.online&type=ws": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://e6618e74-ac18-4ac6-b70b-d2c357a8be86@130.193.57.117:80?security=tls&sni=cdn.juk.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc": {
     "success_count": 0,
@@ -5435,30 +5068,30 @@
   },
   "vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?encryption=none&fp=&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&security=reality&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddee\ud83c\uddea Ireland [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?flow=xtls-rprx-vision&security=reality&sni=www.lenovo.com&fp=firefox&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&sid=0c203e78519eb899": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
-    "last_lat": 100
+    "last_lat": 99
   },
   "vless://ec4d4019-f8a4-4507-9f23-7abbdacfde6d@196.240.125.197:8443?flow=xtls-rprx-vision&security=tls&sni=admin.adhara.gripe&alpn=h2&fp=firefox": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=tuzema.karzino-connected.com": {
     "success_count": 0,
@@ -5476,12 +5109,12 @@
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@5.129.253.99:443?security=tls&sni=rookery.moltex.click&alpn=h2&fp=firefox&type=grpc&serviceName=glush.de3.v1&mode=gun": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&fp=chrome&host=ru-nltw1.wemakecode.ru&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp": {
     "success_count": 0,
@@ -5499,12 +5132,12 @@
   },
   "vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@196.240.125.197:8443?flow=xtls-rprx-vision&security=tls&sni=api-v2.adhara.gripe&alpn=h2&fp=firefox": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?type=tcp&security=reality&path=/&sni=ya.ru&fp=chrome&flow=xtls-rprx-vision&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI": {
     "success_count": 0,
@@ -5522,48 +5155,48 @@
   },
   "vless://ab8a0c76-23f7-4646-bacd-c61d04cb156a@168.113.142.110:444?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=v3oV6FxtFNHu4fWj4hryoTKPZyKzGNXHH-a8TcMZy0U&security=reality&sid=39bf714997818b09&sni=dl.google.com&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
-    "last_lat": 100
+    "last_lat": 99
   },
   "vless://52d4f520-cf49-4841-8f89-4d47b122499b@168.113.253.195:9552?security=tls&sni=lt-r.ahuel.net&alpn=h2&fp=firefox&type=grpc&serviceName=catalog-sync&mode=gun": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://3c56015a-9ef5-4818-9f6a-31073f9c774d@91.243.82.215:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=profitscheck.com&pbk=vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY&sid=a7f3c91e2b6d0485&fp=edge": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?&security=reality&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&fp=chrome&sni=90ac46t.msk1.safetunn.shop&type=tcp&headerType=none&path=%2F": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddee\ud83c\uddea Ireland [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios": {
     "success_count": 0,
@@ -5574,21 +5207,21 @@
   },
   "vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@trx.tools:443?type=ws&security=tls&sni=trx.tools&fp=edge&alpn=http%2F1.1&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fpartner-ddg%2F": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf3\ud83c\uddf1 \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&insecure=1&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sid=&sni=absolute-disaster.org&type=tcp&fp=ios": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&fp=ios&spx=/&path=/&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D": {
     "success_count": 0,
@@ -5599,21 +5232,21 @@
   },
   "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@95.129.236.171:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=gateway.console.pc-club.app&path=%2Fgateway%2Fv1%2Fws%2Fb038b793ebe4ef7320568c1fd590fd31&security=tls&sni=gateway.console.pc-club.app&type=ws": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@161.104.106.131:443?security=tls&sni=brookhaven.moltex.click&alpn=h2&fp=firefox&type=grpc&serviceName=glush.wifi.v1": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?flow=xtls-rprx-vision&fp=chrome&host=ya.ru&path=/&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI&security=reality&sni=ya.ru&type=tcp": {
     "success_count": 0,
@@ -5624,28 +5257,28 @@
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-8.worlds-aii-agents.com&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&sid=c1f4f0440051d708&fp=chrome&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-8.worlds-aii-agents.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-8.worlds-aii-agents.com&fp=randomized&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&sid=c1f4f0440051d708&packetEncoding=xudp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
@@ -5658,12 +5291,12 @@
   },
   "vless://e6618e74-ac18-4ac6-b70b-d2c357a8be86@mostik.juk.su:80?encryption=none&type=grpc&security=tls&sni=cdn.juk.su&fp=firefox&alpn=h2&serviceName=grpc": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf8\ud83c\uddea Sweden [*CIDR] YA",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&flow=&serviceName=grpc-tunnel&sni=dl.google.com&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&fp=chrome": {
     "success_count": 0,
@@ -5681,12 +5314,12 @@
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?security=reality&encryption=none&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-8.worlds-aii-agents.com&sid=c1f4f0440051d708": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?security=tls&sni=lowland.moltex.click&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=lowland.moltex.click&path=%2Fapi%2Fde3%2Fsync&mode=auto": {
     "success_count": 0,
@@ -5697,28 +5330,28 @@
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=firefox": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf8\ud83c\uddea [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://52d4f520-cf49-4841-8f89-4d47b122499b@168.113.253.195:9552?security=tls&sni=lt-r.ahuel.net&fp=firefox&type=grpc&serviceName=catalog-sync": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&fp=firefox&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&encryption=none&type=tcp": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
@@ -5758,22 +5391,22 @@
     "last_test": 1797429390
   },
   "vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?&security=reality&flow=xtls-rprx-vision&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568&fp=firefox&sni=www.wildberries.ru&type=tcp&headerType=none&host=www.wildberries.ru&path=%2F": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?flow=xtls-rprx-vision&security=reality&sni=assets-sh-8.worlds-aii-agents.com&fp=randomized&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&sid=c1f4f0440051d708&packetEncoding=xudp&encryption=none&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp": {
     "success_count": 0,
@@ -5783,11 +5416,11 @@
     "last_test": 1797429390
   },
   "vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=firefox&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390,
+    "last_test": 1797460147,
     "last_speed": 1.0,
     "last_lat": 99
   },
@@ -5806,31 +5439,31 @@
     "last_test": 1797429390
   },
   "vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?host=ras.rtkdvbr.cc&path=%2Feuapws&security=tls&sni=ras.rtkdvbr.cc&type=ws": {
-    "success_count": 2,
+    "success_count": 3,
     "fail_count": 0,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=safari": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf8\ud83c\uddea [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=ios": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf8\ud83c\uddea [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://Fluffy_VPN-Oth8rOq3@104.171.135.229:443?security=reality&type=tcp&sni=absolute-disaster.org&flow=xtls-rprx-vision&fp=firefox&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&alpn=h2%2Chttp%2F1.1&allowInsecure=1": {
     "success_count": 0,
@@ -5841,12 +5474,12 @@
   },
   "vless://ec4d4019-f8a4-4507-9f23-7abbdacfde6d@196.240.125.197:8443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=admin.adhara.gripe&type=tcp": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=safari": {
     "success_count": 0,
@@ -5864,12 +5497,12 @@
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?security=tls&sni=cobblestone.merlano.monster&alpn=h2&fp=firefox&type=grpc&serviceName=glush.de5.v1&mode=gun": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?security=reality&sni=tea-notes.online&fp=qq&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none": {
     "success_count": 0,
@@ -5880,578 +5513,843 @@
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?security=tls&sni=lagoon.gerqix.online&alpn=http%2F1.1&fp=firefox&type=ws&host=lagoon.gerqix.online&path=%2Fapi%2Fde5%2Fstream": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@lagoon.gerqix.online:443?type=ws&security=tls&sni=lagoon.gerqix.online&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde5%2Fstream&host=lagoon.gerqix.online": {
     "success_count": 2,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?&security=reality&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&fp=firefox&packet-encoding=xudp&sni=90ac46t.msk1.safetunn.shop&type=tcp&headerType=none&host=90ac46t.msk1.safetunn.shop&path=%2F": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddee\ud83c\uddea Ireland [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?&security=reality&flow=xtls-rprx-vision&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&sid=05c64cfb7602db7f&fp=randomized&sni=assets-sh-7.worlds-aii-agents.com&type=tcp&headerType=none&host=assets-sh-7.worlds-aii-agents.com&path=%2F": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\udde9\ud83c\uddf0 Denmark [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@136.234.36.148:64029?encryption=none&type=grpc&security=reality&sni=bcfac2g.pl4.fernpath.top&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&sid=ed2826587d6cd9a7&fp=firefox&spx=/&serviceName=a3bc68a87656": {
     "success_count": 1,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797374155,
     "name": "\ud83c\uddee\ud83c\uddf1 Israel [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=safari": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
-    "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
-    "last_test": 1797429390
+    "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&packetEncoding=xudp&sni=stream.study.golangwikito.cfd&fp=firefox&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%223%22%7D%7D": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://371fce94-3fa7-4a37-9521-be34634f78fc@sowt-analitics.me:443?type=ws&security=tls&sni=sowt-analitics.me&fp=firefox&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2F9eff735f656f350b5b60be76b5ebe11e": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddea\ud83c\uddea Estonia [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@161.104.106.131:443?alpn=h2&fp=firefox&security=tls&serviceName=glush.wifi.v1&sni=brookhaven.moltex.click&type=grpc": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?alpn=h2&fp=firefox&security=tls&serviceName=glush.de5.v1&sni=cobblestone.merlano.monster&type=grpc": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@brookhaven.moltex.click:443?fp=firefox&security=tls&serviceName=glush.wifi.v1&sni=brookhaven.moltex.click&type=grpc": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%220%22%2C%22scMinPostsIntervalMs%22%3A%220%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=random&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0033|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?fp=edge&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%220%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%220%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=random&host=dismissaltree.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0007|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=edge": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf8\ud83c\uddea [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@vellum.filnex.baby:443?alpn=h2&fp=firefox&security=tls&serviceName=glush.de3.v1&sni=rookery.moltex.click&type=grpc": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@inlay.merlano.monster:443?type=ws&security=tls&sni=inlay.merlano.monster&fp=firefox&path=%2Fapi%2Fde3%2Fstream": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://a5893c8b-28a2-4947-9a1c-708db25506c3@185.229.9.240:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=YBIVqJtsRjtlEYmEyfRRL_rh5k49rY20jMVGbaQlySI&security=reality&sid=27e53bbcab7593d7&sni=max.ru&type=raw": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0092|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?fp=edge&path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://e5ac9e11-2626-4c45-8514-7a8db1eb5a4b@37.235.170.68:443?security=tls&sni=mobile-api-05.cdnvk.co.uk&fp=firefox": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddeb\ud83c\uddf7 France | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=chrome": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@spindle.filnex.baby:443?type=ws&security=tls&sni=elderglade.elvano.website&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde5%2Fstream&host=spindle.filnex.baby": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://82184549-5d03-4c86-bdac-e55a6c74bd12@185.86.147.241:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=cindercore.dev&pbk=1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18&sid=59eee550a1014198&fp=firefox&spx=%2F": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR] VK",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@mosaic.merlano.monster:443?encryption=none&security=tls&sni=mosaic.merlano.monster&fp=firefox&type=xhttp&path=/api/de3/sync&host=mosaic.merlano.monster&mode=auto": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=park-notes.online&fp=chrome&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&sid=468c24cd9125cb78&type=tcp&headerType=none": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf8\ud83c\uddea Sweden [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://95a608b6-bff1-4e10-bb61-0a39f221bb7d@78.159.246.85:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=null&fp=firefox&host=fitindoor.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=fitindoor.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0045|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@sienna.merlano.monster:443?type=ws&security=tls&sni=sienna.merlano.monster&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde4%2Fstream&host=sienna.merlano.monster": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=null&fp=random&host=dismissaltree.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0008|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=edge": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%220%22%2C%22scMinPostsIntervalMs%22%3A%220%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=random&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0037|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@mosaic.merlano.monster:443?encryption=none&security=tls&sni=mosaic.merlano.monster&fp=chrome&type=xhttp&path=/api/de3/sync&host=mosaic.merlano.monster&mode=auto": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://9c024798-b71e-43fe-ab65-4bbf707ee28c@189.74.106.86:443?flow=xtls-rprx-vision&security=reality&sni=maptiles-cdn.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@188.120.225.85:41448?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=09f696119a54ea3c&fp=qq&type=tcp": {
-    "success_count": 0,
-    "fail_count": 1,
+    "success_count": 1,
+    "fail_count": 0,
     "first_seen": 1797429390,
     "name": "\ud83c\uddef\ud83c\uddf5 Japan [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147,
+    "last_speed": 1.0,
+    "last_lat": 99
   },
   "vless://f3748fc6-3d0f-4346-85cf-2be33d407465@66.90.96.19:443?type=xhttp&security=tls&fp=safari&sni=f3748fc6.ferrin.uk&mode=auto": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://a5893c8b-28a2-4947-9a1c-708db25506c3@185.229.9.176:46018?encryption=none&fp=firefox&mode=gun&pbk=een4U3X5mnY1gH2swiakXS9BJ8P4omf8Qp_s8sTp_3Y&security=reality&sid=68ae5e7c11f80af5&sni=ligastavok.ru&type=grpc": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0086|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6a2aff19-ff1f-4a13-96c8-a4d8986a9699@78.159.246.179:2053?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=firefox&host=randomquaint.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=randomquaint.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0046|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?fp=firefox&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\uddeb\ud83c\uddee Finland | \ud83c\udf10 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?encryption=none&security=tls&sni=lowland.moltex.click&fp=firefox&type=xhttp&path=/api/de3/sync&host=lowland.moltex.click&mode=auto": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.250.84:2053?alpn=h2%2C%2Bhttp%2F1.1&encryption=none&extra=null&fp=firefox&host=summerculture.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=summerculture.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0020|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-8.worlds-aii-agents.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-8.worlds-aii-agents.com&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&sid=c1f4f0440051d708&fp=chrome&type=tcp": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://5725fb87-4e27-4bf8-ac59-38dec279b9ef@95.129.236.5:443?alpn=h2&encryption=none&extra=null&fp=firefox&host=mediajets.ru&mode=packet-up&path=/xhttp&security=tls&sni=mediajets.ru&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddf4 Romania [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&fp=safari&type=xhttp&path=/&host=kx7.pythonmakemigreat.wiki&mode=packet-up": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://a5893c8b-28a2-4947-9a1c-708db25506c3@185.229.9.240:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=1uox9vg8wi_akm_7I_v8xM0MF32jTtqkxlvnqC9Yux8&security=reality&sid=27e53bbcab7593d7&sni=yandex.ru&type=raw": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf5\ud83c\uddf1\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0091|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?alpn=h2&encryption=none&extra=null&fp=random&host=dismissaltree.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0009|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=random&host=dismissaltree.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0034|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://9b772471-d630-4660-bfa7-a72b7384aa40@66.90.96.18:443?type=xhttp&security=tls&fp=safari&sni=9b772471.ferrin.uk&mode=auto": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands | \ud83c\udf10 [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.250.84:2053?alpn=h2%2C%2B%2Bhttp%2F1.1&encryption=none&extra=null&fp=firefox&host=summerculture.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=summerculture.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0044|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?&security=reality&flow=xtls-rprx-vision&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568&fp=chrome&sni=www.wildberries.ru&type=tcp&headerType=none&path=%2F": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797429390,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
     "last_speed": 1.0,
-    "last_lat": 100,
-    "last_test": 1797429390
+    "last_lat": 99,
+    "last_test": 1797460147
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-8.worlds-aii-agents.com:443?security=reality&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&fp=randomized&flow=xtls-rprx-vision&sni=assets-sh-8.worlds-aii-agents.com&sid=c1f4f0440051d708": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dismissaltree.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0005|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@161.104.106.131:443?encryption=none&security=tls&sni=brookhaven.moltex.click&fp=firefox&type=grpc&serviceName=glush.wifi.v1": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR] VK",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=ios": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@inlay.merlano.monster:443?type=ws&security=tls&sni=inlay.merlano.monster&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde3%2Fstream&host=inlay.merlano.monster": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=chrome&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0022|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@e3lobcdp.edgecdn.pro:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&sid=4d3068f7578dd33d&fp=chrome&spx=%2F": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR] CDN",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://9c024798-b71e-43fe-ab65-4bbf707ee28c@189.74.106.149:443?flow=xtls-rprx-vision&security=reality&sni=maptiles-cdn.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&fp=edge&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fpartner-ddg%2F&security=tls&sni=trx.tools&type=ws": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf3\ud83c\uddf1 \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
-    "last_test": 1797429390
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
+    "last_test": 1797460147
   },
   "vless://9cfb9099-439f-4bd2-87d3-54e67269fdc3@188.225.77.254:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=rJ-fFNYXh7WW9LuYe1N71fh7nAEe5i09Pi5ZDSDlH1s&security=reality&sid=4951a2313524dd8f&sni=io.ozone.ru&type=raw": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf8\ud83c\uddea\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0101|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A++%22xPaddingBytes%22%3A+%22100-500%22%2C%0A++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C%0A++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C%0A++%22scMaxBufferedPosts%22%3A+10%2C%0A++%22xmux%22%3A+%7B%0A++++%22maxConnections%22%3A+%223%22%0A++%7D%0A%7D&fp=safari": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@5.129.253.99:443?encryption=none&security=tls&sni=rookery.moltex.click&fp=firefox&type=grpc&serviceName=glush.de3.v1": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 100,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@185.141.227.180:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=null&fp=random&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dismissaltree.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0035|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@sundial.filnex.baby:443?encryption=none&security=tls&sni=silverfen.elvano.website&fp=firefox&type=ws&path=/api/de4/stream": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?security=tls&sni=lagoon.gerqix.online&alpn=http%2F1.1&fp=firefox&type=ws&host=lagoon.gerqix.online&path=%2Fapi%2Fde5%2Fstream&encryption=none": {
     "success_count": 1,
-    "fail_count": 0,
+    "fail_count": 1,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://703911ba-0247-474b-bd58-61a6a7ac1c4a@ru25.addonway.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru25.addonway.top&pbk=7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY&sid=cf87d86271b63fcb&fp=firefox&spx=/": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?fp=firefox&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws": {
-    "success_count": 0,
-    "fail_count": 1,
+    "success_count": 1,
+    "fail_count": 0,
     "first_seen": 1797429390,
-    "name": "\ud83c\uddeb\ud83c\uddee Finland | \ud83c\udf10 [*CIDR] VK",
-    "last_test": 1797429390
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
+    "last_test": 1797460147,
+    "last_speed": 1.0,
+    "last_lat": 100
   },
   "vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=firefox&type=tcp": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf1\ud83c\uddf9 Lithuania | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
-    "last_lat": 99,
-    "last_test": 1797429390
+    "last_lat": 100,
+    "last_test": 1797460147
   },
   "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?alpn=http%2F1.1&fp=edge&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
-    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea [*CIDR] VK",
-    "last_test": 1797429390
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
+    "last_test": 1797460147
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.178:443?flow=xtls-rprx-vision&security=reality&sni=assets-sh-7.worlds-aii-agents.com&fp=randomized&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&sid=05c64cfb7602db7f": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddf0 Denmark [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?type=grpc&security=tls&fp=chrome&sni=xssite.webredirect.org&mode=gun&serviceName=grpc-ru": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://f3748fc6-3d0f-4346-85cf-2be33d407465@66.90.96.19:443?security=tls&sni=f3748fc6.ferrin.uk&alpn=h2&fp=safari&type=xhttp&path=%2F&mode=auto": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
-    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
-    "last_test": 1797429390
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands | \ud83c\udf10 [*CIDR]",
+    "last_test": 1797460147
   },
   "vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.250.84:2053?alpn=h2%2Chttp%2F1.1&encryption=none&extra=null&host=summerculture.net&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=summerculture.net&type=xhttp": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0048|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-7.worlds-aii-agents.com&fp=chrome&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&sid=05c64cfb7602db7f&type=tcp&headerType=none": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddf0 Denmark [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8@93.188.184.150:443?encryption=none&fp=edge&mode=gun&pbk=aYz4_13W8gtAXGBrWeqJXtExahAJ9kUPDapqeyAlYCk&security=reality&serviceName=ru-api&sni=ru-1-2.unturned-rust-dead.lol&type=grpc": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf7\ud83c\uddfa\u041e\u0431\u0445\u043e\u0434\u044b - TG: AirLinkVPNBot |0031|",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&flow=&serviceName=grpc-tunnel&sni=dl.google.com&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&fp=safari": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": "\ud83c\uddf3\ud83c\uddf4 Norway [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?fp=edge&host=xsru2.freeddns.org&path=%2Fwsru&security=tls&sni=xsru2.freeddns.org&type=ws": {
     "success_count": 0,
-    "fail_count": 1,
+    "fail_count": 2,
     "first_seen": 1797429390,
     "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
-    "last_test": 1797429390
+    "last_test": 1797460147
   },
   "vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=chrome&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913": {
-    "success_count": 1,
+    "success_count": 2,
     "fail_count": 0,
     "first_seen": 1797429390,
     "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
     "last_speed": 1.0,
+    "last_lat": 100,
+    "last_test": 1797460147
+  },
+  "vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&sni=ru-nltw1.wemakecode.ru&fp=chrome": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=ios&alpn=http%2F1.1&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
+    "last_speed": 1.0,
     "last_lat": 99,
-    "last_test": 1797429390
+    "last_test": 1797460147
+  },
+  "vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddee\ud83c\uddea Ireland [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&fp=chrome&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2117?security=reality&flow=xtls-rprx-vision&sni=s3-msk.storage.bymsystems.uk&type=tcp&fp=firefox&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&sid=9141cf074f5a8f54": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde8\ud83c\uddf1 Chile [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://535e0c47-557e-492b-9aa6-cf32013a9eec@189.74.106.54:443?flow=xtls-rprx-vision&security=reality&sni=maptiles-cdn.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde9\ud83c\uddea Germany [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&fp=firefox&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-500%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22500000-1000000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2220-40%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%2010%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%223%22%0A%20%20%7D%0A%7D": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%252F1.1&encryption=none&fp=edge&host=s677777.autokupol.ru&path=%252Fapi%252Fv2%252Fpartner-ddg%252F&security=tls&sni=trx.tools&type=ws": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddec\ud83c\udde7 \ud83c\uddf3\ud83c\uddf1 \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://67a4b839-6113-000a-8329-7d0b96073993@139.100.213.31:443?encryption=none&type=ws&security=tls&sni=shmyak-game.com&fp=firefox&path=/ws-d3dce97ffc67ffae781a6122&host=shmyak-game.com": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://f73dadd8-e9f3-4e67-a25d-55751d217596@136.234.20.135:51976?encryption=none&type=grpc&security=reality&sni=67bc91g.de-p2.pebblynn.pics&pbk=75T6X5TK2Ma-SSzwr-6g52A931WiR4e1yqQU-mz3n3I&sid=bde681bfea10ee1a&fp=firefox&serviceName=720311e2f269": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf9\ud83c\uddf7 Turkey [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@spindle.filnex.baby:443?alpn=http%2F1.1&fp=firefox&host=spindle.filnex.baby&path=%2Fapi%2Fde5%2Fstream&security=tls&sni=elderglade.elvano.website&type=ws": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "hysteria2://4f689be8-f91a-4a8f-8416-19c135774def@189.74.114.208:54183?sni=route-to-yandex.top&fp=firefox&alpn=h3": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?type=tcp&security=tls&flow=xtls-rprx-vision&fp=safari&sni=tuzema.karzino-connected.com&host=/?telegram---marambashi---marambashi---marambashi---marambashi": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde8\ud83c\udde6 \ud83c\uddf3\ud83c\uddf1 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://ea6efc82-613f-4ca2-aa7e-80cd5b6c69e2@5.129.198.91:443?encryption=none&security=reality&sni=max.ru&pbk=ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4&sid=e586ab4cb26fd3ab&fp=firefox&type=grpc&serviceName=vosk-grpc": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf5\ud83c\uddf1 Poland [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?security=reality&encryption=none&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.lenovo.com&sid=0c203e78519eb899": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR]",
+    "last_speed": 1.0,
+    "last_lat": 100,
+    "last_test": 1797460147
+  },
+  "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&fp=android&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
+    "last_speed": 1.0,
+    "last_lat": 99,
+    "last_test": 1797460147
+  },
+  "vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?type=tcp&security=tls&sni=tuzema.karzino-connected.com&fp=chrome&flow=xtls-rprx-vision": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde8\ud83c\udde6 \ud83c\uddf3\ud83c\uddf1 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "hysteria2://df9a831b-0e76-473e-bd28-1f1c50a8e6cb@189.74.114.208:54183?sni=route-to-yandex.top": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
+    "last_speed": 1.0,
+    "last_lat": 100,
+    "last_test": 1797460147
+  },
+  "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?alpn=http%2F1.1&fp=chrome&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
+    "last_speed": 1.0,
+    "last_lat": 99,
+    "last_test": 1797460147
+  },
+  "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&fp=qq&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf4 Norway [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://946697cf-a179-40f3-aece-dacfbdb547ec@pl.voskvpn.ru:443?encryption=none&type=grpc&security=reality&sni=max.ru&pbk=ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4&sid=e586ab4cb26fd3ab&fp=chrome&serviceName=vosk-grpc": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee \ud83c\uddfa\ud83c\uddf8 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@5.129.253.99:443?alpn=h2&fp=firefox&security=tls&serviceName=glush.de3.v1&sni=rookery.moltex.click&type=grpc": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?flow=xtls-rprx-vision&fp=randomized&host=assets-sh-7.worlds-aii-agents.com&path=%2F&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&security=reality&sid=05c64cfb7602db7f&sni=assets-sh-7.worlds-aii-agents.com&type=tcp": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde9\ud83c\uddf0 Denmark [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=random": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?alpn=http%2F1.1&fp=chrome&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\udde9\ud83c\uddea \ud83c\uddfa\ud83c\uddf8 [*CIDR] VK",
+    "last_speed": 1.0,
+    "last_lat": 99,
+    "last_test": 1797460147
+  },
+  "vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@e3lobcdp.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&sid=4d3068f7578dd33d&fp=chrome&spx=/": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR] CDN",
+    "last_test": 1797460147
+  },
+  "vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@46.243.234.136:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&security=reality&sid=4d3068f7578dd33d&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&spx=%2F&type=raw": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddfa\ud83c\uddf8 United States [*CIDR] CDN",
+    "last_test": 1797460147
+  },
+  "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
+    "last_speed": 1.0,
+    "last_lat": 99,
+    "last_test": 1797460147
+  },
+  "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=firefox": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": ".\ud81a\udd54 \u0741 \u02d6\u05b4\ud83d\udef8\u0f04\u02d6\u00b0. | [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&sni=ru-nltw1.wemakecode.ru&fp=ios": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&sni=cdn.study.golangwikito.cfd&fp=edge&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddeb\ud83c\uddee Finland [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?alpn=http%2F1.1&fp=firefox&host=lagoon.gerqix.online&path=%2Fapi%2Fde5%2Fstream&security=tls&sni=lagoon.gerqix.online&type=ws": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://Fluffy_VPN-Oth8rOq3@104.171.135.229:443?security=reality&type=tcp&sni=absolute-disaster.org&flow=xtls-rprx-vision&fp=chrome&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&alpn=h2%2Chttp%2F1.1&allowInsecure=1": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\uddf3\ud83c\uddf1 The Netherlands [*CIDR]",
+    "last_test": 1797460147
+  },
+  "vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@161.104.106.131:443?alpn=h2&security=tls&serviceName=glush.wifi.v1&sni=brookhaven.moltex.click&type=grpc": {
+    "success_count": 0,
+    "fail_count": 1,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udde9\ud83c\uddea Germany | \ud83c\udf10 [*CIDR] VK",
+    "last_test": 1797460147
+  },
+  "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?type=ws&security=tls&path=/api/notes/v128-fi&sni=notes128.gazette.help&fp=edge": {
+    "success_count": 1,
+    "fail_count": 0,
+    "first_seen": 1797460147,
+    "name": "\ud83c\udf10 Anycast-IP | \ud83c\uddeb\ud83c\uddee [*CIDR] VK",
+    "last_speed": 1.0,
+    "last_lat": 100,
+    "last_test": 1797460147
   }
 }
